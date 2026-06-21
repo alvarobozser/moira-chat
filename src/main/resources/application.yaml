@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: agent
+  ai:
+    anthropic:
+      api-key: ${ANTHROPIC_API_KEY}
+      chat:
+        options:
+          model: claude-haiku-4-5

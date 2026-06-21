@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\Usuario\\\\Downloads\\\\agent\" -Force | Select-Object Name, @{Name='Type';Expression={if \\($_.PSIsContainer\\) {'Dir'} else {'File'}}} | Format-Table -AutoSize)",
+      "PowerShell(Get-ChildItem -Path \"c:\\\\Users\\\\Usuario\\\\Downloads\\\\agent\\\\src\\\\main\\\\java\" -Recurse -File | Select-Object FullName | ForEach-Object { $_.FullName.Replace\\(\"c:\\\\Users\\\\Usuario\\\\Downloads\\\\agent\\\\\", \"\"\\) })"
+    ]
+  }
+}
